@@ -15,7 +15,7 @@ public class DBConnection {
             String url = "jdbc:mysql://localhost:3306/hospital?useSSL=false&allowPublicKeyRetrieval=true";
 
             String username = "root";
-            String password = "root";
+            String password = "#####";
 
             con = DriverManager.getConnection(
                 url, username, password
